@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "bok_source_date": "2026-11-27",
-    "bok_usd_krw": 1342.7,
-    "cbr_usd_rub": 82.2732,
-    "cbr_eur_rub": 90.2948,
-    "calc_rub_krw": 16.320017,
-    "krw_1_5m_to_rub": 91912,
-    "usd_rub": 82.2732,
-    "krw_rub": 16.320017,
-    "naver_rub_krw": 16.27,
-    "naver_change": -0.11,
-    "naver_change_pct": "-0.67%",
-    "naver_time": "2026.11.28 06:58",
-    "score": 60,
-    "signal": "■ NORMAL"
-  },
-  {
     "date": "2026-11-29",
     "bok_source_date": "2026-11-27",
     "bok_usd_krw": 1342.7,
@@ -68,7 +51,7 @@
     "naver_change": -0.07,
     "naver_change_pct": "-0.43%",
     "naver_time": "2026.12.02 06:25",
-    "score": 67,
+    "score": 66,
     "signal": "● GOOD"
   },
   {
@@ -89,8 +72,8 @@
     "naver_cash_sell": 13.17,
     "naver_send": 16.51,
     "naver_receive": 15.41,
-    "score": 80,
-    "signal": "▲ BEST"
+    "score": 79,
+    "signal": "● GOOD"
   },
   {
     "date": "2026-12-03",
@@ -110,7 +93,7 @@
     "naver_cash_sell": 13.2,
     "naver_send": 16.56,
     "naver_receive": 15.44,
-    "score": 77,
+    "score": 75,
     "signal": "● GOOD"
   },
   {
@@ -127,7 +110,7 @@
     "naver_change": -0.17,
     "naver_change_pct": "-1.06%",
     "naver_time": "2026.12.05 05:23",
-    "score": 76,
+    "score": 75,
     "signal": "● GOOD"
   },
   {
@@ -144,7 +127,7 @@
     "naver_change": -0.16,
     "naver_change_pct": "-1.00%",
     "naver_time": "2026.12.05 21:57",
-    "score": 82,
+    "score": 80,
     "signal": "▲ BEST"
   },
   {
@@ -161,8 +144,8 @@
     "naver_change": -0.15,
     "naver_change_pct": "-0.94%",
     "naver_time": "2026.12.06 17:35",
-    "score": 80,
-    "signal": "▲ BEST"
+    "score": 78,
+    "signal": "● GOOD"
   },
   {
     "date": "2026-12-07",
@@ -182,7 +165,28 @@
     "naver_cash_sell": 13.04,
     "naver_send": 16.35,
     "naver_receive": 15.25,
-    "score": 82,
+    "score": 80,
     "signal": "▲ BEST"
+  },
+  {
+    "date": "2026-12-08",
+    "bok_source_date": "2026-12-08",
+    "bok_usd_krw": 1315.2,
+    "cbr_usd_rub": 83.2502,
+    "cbr_eur_rub": 89.9185,
+    "calc_rub_krw": 15.79816,
+    "krw_1_5m_to_rub": 94948,
+    "usd_rub": 83.2502,
+    "krw_rub": 15.79816,
+    "naver_rub_krw": 15.78,
+    "naver_change": 0.01,
+    "naver_change_pct": "0.06%",
+    "naver_time": "2026.12.08 10:34",
+    "naver_cash_buy": 17.27,
+    "naver_cash_sell": 13.02,
+    "naver_send": 16.33,
+    "naver_receive": 15.23,
+    "score": 79,
+    "signal": "● GOOD"
   }
 ]
