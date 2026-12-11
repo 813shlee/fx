@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "bok_source_date": "2026-12-01",
-    "bok_usd_krw": 1333.7,
-    "cbr_usd_rub": 82.3692,
-    "cbr_eur_rub": 90.2519,
-    "calc_rub_krw": 16.191732,
-    "krw_1_5m_to_rub": 92640,
-    "usd_rub": 82.3692,
-    "krw_rub": 16.191732,
-    "naver_rub_krw": 16.04,
-    "naver_change": -0.07,
-    "naver_change_pct": "-0.43%",
-    "naver_time": "2026.12.02 06:25",
-    "score": 60,
-    "signal": "■ NORMAL"
-  },
-  {
     "date": "2026-12-02",
     "bok_source_date": "2026-12-02",
     "bok_usd_krw": 1324.7,
@@ -34,8 +17,8 @@
     "naver_cash_sell": 13.17,
     "naver_send": 16.51,
     "naver_receive": 15.41,
-    "score": 70,
-    "signal": "● GOOD"
+    "score": 60,
+    "signal": "■ NORMAL"
   },
   {
     "date": "2026-12-03",
@@ -55,8 +38,8 @@
     "naver_cash_sell": 13.2,
     "naver_send": 16.56,
     "naver_receive": 15.44,
-    "score": 67,
-    "signal": "● GOOD"
+    "score": 59,
+    "signal": "■ NORMAL"
   },
   {
     "date": "2026-12-04",
@@ -72,8 +55,8 @@
     "naver_change": -0.17,
     "naver_change_pct": "-1.06%",
     "naver_time": "2026.12.05 05:23",
-    "score": 67,
-    "signal": "● GOOD"
+    "score": 61,
+    "signal": "■ NORMAL"
   },
   {
     "date": "2026-12-05",
@@ -89,7 +72,7 @@
     "naver_change": -0.16,
     "naver_change_pct": "-1.00%",
     "naver_time": "2026.12.05 21:57",
-    "score": 73,
+    "score": 66,
     "signal": "● GOOD"
   },
   {
@@ -106,7 +89,7 @@
     "naver_change": -0.15,
     "naver_change_pct": "-0.94%",
     "naver_time": "2026.12.06 17:35",
-    "score": 72,
+    "score": 65,
     "signal": "● GOOD"
   },
   {
@@ -127,7 +110,7 @@
     "naver_cash_sell": 13.04,
     "naver_send": 16.35,
     "naver_receive": 15.25,
-    "score": 74,
+    "score": 68,
     "signal": "● GOOD"
   },
   {
@@ -144,7 +127,7 @@
     "naver_change": 0.18,
     "naver_change_pct": "1.14%",
     "naver_time": "2026.12.09 07:53",
-    "score": 73,
+    "score": 67,
     "signal": "● GOOD"
   },
   {
@@ -161,7 +144,7 @@
     "naver_change": 0.13,
     "naver_change_pct": "0.82%",
     "naver_time": "2026.12.10 02:38",
-    "score": 78,
+    "score": 72,
     "signal": "● GOOD"
   },
   {
@@ -178,7 +161,28 @@
     "naver_change": 0.06,
     "naver_change_pct": "0.37%",
     "naver_time": "2026.12.11 04:14",
-    "score": 61,
+    "score": 56,
+    "signal": "■ NORMAL"
+  },
+  {
+    "date": "2026-12-11",
+    "bok_source_date": "2026-12-11",
+    "bok_usd_krw": 1319.6,
+    "cbr_usd_rub": 82.7717,
+    "cbr_eur_rub": 90.0556,
+    "calc_rub_krw": 15.942647,
+    "krw_1_5m_to_rub": 94087,
+    "usd_rub": 82.7717,
+    "krw_rub": 15.942647,
+    "naver_rub_krw": 16.1,
+    "naver_change": -0.06,
+    "naver_change_pct": "-0.37%",
+    "naver_time": "2026.12.11 14:30",
+    "naver_cash_buy": 17.62,
+    "naver_cash_sell": 13.29,
+    "naver_send": 16.66,
+    "naver_receive": 15.54,
+    "score": 56,
     "signal": "■ NORMAL"
   }
 ]
