@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "bok_source_date": "2026-12-08",
-    "bok_usd_krw": 1315.2,
-    "cbr_usd_rub": 83.2502,
-    "cbr_eur_rub": 89.9185,
-    "calc_rub_krw": 15.79816,
-    "krw_1_5m_to_rub": 94948,
-    "usd_rub": 83.2502,
-    "krw_rub": 15.79816,
-    "naver_rub_krw": 15.95,
-    "naver_change": 0.18,
-    "naver_change_pct": "1.14%",
-    "naver_time": "2026.12.09 07:53",
-    "score": 60,
-    "signal": "■ NORMAL"
-  },
-  {
     "date": "2026-12-09",
     "bok_source_date": "2026-12-09",
     "bok_usd_krw": 1316.8,
@@ -30,7 +13,7 @@
     "naver_change": 0.13,
     "naver_change_pct": "0.82%",
     "naver_time": "2026.12.10 02:38",
-    "score": 64,
+    "score": 60,
     "signal": "■ NORMAL"
   },
   {
@@ -47,7 +30,7 @@
     "naver_change": 0.06,
     "naver_change_pct": "0.37%",
     "naver_time": "2026.12.11 04:14",
-    "score": 51,
+    "score": 50,
     "signal": "■ NORMAL"
   },
   {
@@ -81,7 +64,7 @@
     "naver_change": -0.12,
     "naver_change_pct": "-0.74%",
     "naver_time": "2026.12.12 17:45",
-    "score": 54,
+    "score": 53,
     "signal": "■ NORMAL"
   },
   {
@@ -115,7 +98,7 @@
     "naver_change": -0.11,
     "naver_change_pct": "-0.69%",
     "naver_time": "2026.12.15 05:23",
-    "score": 46,
+    "score": 45,
     "signal": "▼ BAD"
   },
   {
@@ -153,8 +136,8 @@
     "naver_change": 0.02,
     "naver_change_pct": "0.12%",
     "naver_time": "2026.12.17 05:31",
-    "score": 50,
-    "signal": "■ NORMAL"
+    "score": 49,
+    "signal": "▼ BAD"
   },
   {
     "date": "2026-12-17",
@@ -171,6 +154,27 @@
     "naver_change_pct": "-0.49%",
     "naver_time": "2026.12.18 02:46",
     "score": 43,
+    "signal": "▼ BAD"
+  },
+  {
+    "date": "2026-12-18",
+    "bok_source_date": "2026-12-18",
+    "bok_usd_krw": 1349.9,
+    "cbr_usd_rub": 83.2852,
+    "cbr_eur_rub": 89.1485,
+    "calc_rub_krw": 16.208162,
+    "krw_1_5m_to_rub": 92546,
+    "usd_rub": 83.2852,
+    "krw_rub": 16.208162,
+    "naver_rub_krw": 16.24,
+    "naver_change": 0.15,
+    "naver_change_pct": "0.93%",
+    "naver_time": "2026.12.18 19:19",
+    "naver_cash_buy": 17.78,
+    "naver_cash_sell": 13.4,
+    "naver_send": 16.8,
+    "naver_receive": 15.68,
+    "score": 39,
     "signal": "▼ BAD"
   }
 ]
